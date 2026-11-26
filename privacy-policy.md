@@ -21,7 +21,8 @@ With your permission, the app uses your precise location to show your position, 
 - Weather, map, radar, forecast and country downloads: requests to our server say what is wanted, for example an airfield code or a country.
 - Installation ID and app version: a random identifier created by the app, and the app's version number, sent to our server to count how many installations use it and which versions they run. The identifier is not your name, phone number or advertising ID.
 - Airfield charts, if this version offers them: downloaded directly from the French aeronautical information service (SIA), which receives your IP address, the chart requested and the app name.
-- Like any internet service, our server and the network in front of it, and the SIA, see the IP address of the connection.
+- Aircraft photos, if this version offers them: when you tap an aircraft in the traffic, its ICAO address is sent directly to Planespotters.net and the photo is downloaded from there. Planespotters.net receives your IP address, that address and the app name and version.
+- Like any internet service, our server and the network in front of it, the SIA and Planespotters.net see the IP address of the connection.
 
 These requests are encrypted in transit (HTTPS). A traffic receiver on your local network is read on the phone, and what it sends is not forwarded by the app.
 
