@@ -19,7 +19,7 @@ With your permission, the app uses your precise location to show your position, 
 - Internet traffic: while it is on, your position, rounded to two decimal places (about 1 km), and the search radius are sent to our server. For ADS-B traffic, our server passes them to adsb.lol.
 - Route winds: points of your route, which can include your position, with their times and altitudes, are sent to our server.
 - Weather, map, radar, forecast and country downloads: requests to our server say what is wanted, for example an airfield code or a country.
-- Installation ID: a random identifier created by the app and sent to our server, to count how many installations use it. It is not your name, phone number or advertising ID.
+- Installation ID and app version: a random identifier created by the app, and the app's version number, sent to our server to count how many installations use it and which versions they run. The identifier is not your name, phone number or advertising ID.
 - Airfield charts, if this version offers them: downloaded directly from the French aeronautical information service (SIA), which receives your IP address, the chart requested and the app name.
 - Like any internet service, our server and the network in front of it, and the SIA, see the IP address of the connection.
 
@@ -34,12 +34,12 @@ If Android backup or phone-to-phone transfer is on, your database (including the
 ## How long data is kept
 
 - On your phone: until you delete it, clear the app's data or uninstall the app. Backups follow your Google account settings.
-- Installation ID on our server: deleted after 90 days without use. Daily request counts are deleted after 90 days.
-- Server request log: holds the address of each request, which can include the position or route points. It is kept until the server software is next updated or reinstalled.
+- Installation ID and app version on our server: deleted after 90 days without use. Daily counts of requests and installations, and response times, are deleted after 90 days.
+- Server logs: our server keeps no log of requests, so the position and route points sent to it are not written there. It keeps technical messages, such as start-up and errors, in a log of limited size where the oldest are overwritten.
 
 ## Why we use it, and your rights
 
-We use position and route points to provide the feature you asked for, and the installation ID and logs for our legitimate interest in running and securing the service. Under European data protection law you may ask to access, correct, delete or restrict your data, object to its use, and complain to your data protection authority (in France, the CNIL). Write to g42l.dev@gmail.com. Because there are no accounts, we may be unable to tell which server records are yours.
+We use position and route points to provide the feature you asked for, and the installation ID, app version and logs for our legitimate interest in running and securing the service. Under European data protection law you may ask to access, correct, delete or restrict your data, object to its use, and complain to your data protection authority (in France, the CNIL). Write to g42l.dev@gmail.com. Because there are no accounts, we may be unable to tell which server records are yours.
 
 ## Changes
 
